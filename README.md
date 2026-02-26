@@ -1,16 +1,23 @@
-## Hi there 👋
+# **Hola, soy Dorién** 👋  
+Aprendiz de Programación 🧠💻  
+📍 Madrid, España  
 
-<!--
-**Dorienbyte/Dorienbyte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Actualmente en proceso de aprendizaje y crecimiento constante 🚀  
 
-Here are some ideas to get you started:
+### 🚀 Tecnologías en formación:
+- HTML / CSS / JavaScript
+- SQL
+- Java
+- Python
+- Próximamente: React ⚛️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📚 Actualmente:
+Me estoy formando paso a paso, construyendo bases sólidas en desarrollo web y programación.
+
+### 🎯 Objetivo:
+Convertirme en desarrollador profesional y especializarme en frameworks modernos como React.
+
+---
+⭐ Siempre aprendiendo, siempre mejorando.
+[LinkedIn](https://www.linkedin.com/in/dorien-llanes-7a94363aa/)
+
